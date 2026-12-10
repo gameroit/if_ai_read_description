@@ -1,0 +1,16 @@
+ABISMO - paquete para GitHub Pages
+==================================
+1. Crea un repositorio en GitHub (p. ej. "abismo"), publico.
+2. Sube TODOS los archivos de esta carpeta a la raiz del repositorio
+   (index.html, manifest.json, sw.js, .nojekyll y la carpeta icons).
+   En la web: "Add file > Upload files", arrastra el contenido y haz Commit.
+3. Settings > Pages > Source: "Deploy from a branch", Branch: main, carpeta / (root). Guarda.
+4. En 1-2 minutos estara en  https://TU_USUARIO.github.io/abismo/
+5. Abre ese enlace en Chrome del movil > menu (3 puntos) > "Instalar aplicacion"
+   (o "Anadir a pantalla de inicio"). Tus amigos hacen lo mismo con el enlace.
+
+Para actualizar el juego: sustituye index.html en el repositorio. Si tienes conexion,
+la app se actualiza sola la siguiente vez que se abre (cambia CACHE en sw.js a
+'abismo-v2' si quieres forzar la limpieza de la cache vieja).
+
+El progreso se guarda en el navegador del propio movil (localStorage, clave "abismo1").
